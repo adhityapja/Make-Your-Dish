@@ -1,0 +1,8 @@
+flask
+requests
+sqlalchemy
+alembic   # optional, not required if simple
+pydantic
+streamlit
+llama-cpp-python    # only if using llama_cpp; optional if using LM Studio API
+python-dotenv
